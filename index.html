@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conversor de Monedas - Desafío Latam</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Chart.js para el gráfico -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <img
+          class="logo"
+          src="assets/imgs/Conversor Pvl-logo-transparent.png"
+          alt="Logo Conversor PVL"
+        />
+
+        <div class="header-text">
+          <h1>
+            <i class="fa-solid fa-coins"></i> Conversor de Monedas para Chile
+          </h1>
+          <p class="subtitle">
+            Convierte tus pesos chilenos a las principales divisas y visualiza
+            su historial en segundos.
+          </p>
+        </div>
+
+        <div class="auth-buttons">
+          <button class="btn login-btn">Iniciar sesión</button>
+          <button class="btn register-btn">Registrarte</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="converter">
+        <label for="amount">Monto en pesos chilenos (CLP):</label>
+        <input type="number" id="amount" placeholder="Ej: 10000" min="1" />
+
+        <label for="currency">Selecciona moneda:</label>
+        <select id="currency">
+          <option value="" disabled selected>-- Elige una moneda --</option>
+          <option value="dolar">Dólar (USD)</option>
+          <option value="euro">Euro (EUR)</option>
+          <option value="uf">Unidad de Fomento (UF)</option>
+          <option value="utm">Unidad Tributaria Mensual (UTM)</option>
+        </select>
+
+        <button id="convert-btn">Convertir</button>
+
+        <div class="result">
+          <h2>Resultado:</h2>
+          <p id="result-text">Ingresa un monto y selecciona una moneda.</p>
+        </div>
+      </section>
+
+      <section class="chart-section">
+        <h2>Historial últimos 10 días</h2>
+        <canvas id="chart"></canvas>
+      </section>
+    </main>
+
+    <footer>© 2025 Camilo Riquelme — Todos los derechos reservados.</footer>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
